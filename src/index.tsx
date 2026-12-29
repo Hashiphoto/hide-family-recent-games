@@ -32,14 +32,6 @@ const Content = ({ patch }: { patch: RecentsPatch }) => {
           />
         </PanelSectionRow>
         <PanelSectionRow>
-          <ToggleField
-            label="Include ones I've played"
-            checked={settings.isHidingPlayed}
-            disabled={!settings.isEnabled}
-            onChange={(isHidingPlayed) => update({ isHidingPlayed })}
-          />
-        </PanelSectionRow>
-        <PanelSectionRow>
           <Field label="Status" description={state.status} />
         </PanelSectionRow>
       </PanelSection>

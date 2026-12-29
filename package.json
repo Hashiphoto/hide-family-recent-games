@@ -1,6 +1,6 @@
 {
   "name": "hide-family-recent-games",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hides Steam Family games from Recent Games on the Steam Deck home screen",
   "type": "module",
   "scripts": {

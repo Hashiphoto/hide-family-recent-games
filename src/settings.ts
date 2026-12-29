@@ -2,10 +2,9 @@ const StorageKey = 'hide-family-recent-games';
 
 export interface Settings {
   isEnabled: boolean;
-  isHidingPlayed: boolean;
 }
 
-const DefaultSettings: Settings = { isEnabled: true, isHidingPlayed: false };
+const DefaultSettings: Settings = { isEnabled: true };
 
 export const loadSettings = (): Settings => {
   try {

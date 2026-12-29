@@ -11,14 +11,11 @@ export interface Selection {
 export const selectGames = (steamGames: number[], settings: Settings): Selection => {
   if (!settings.isEnabled) return { games: steamGames, hidden: [] };
   const familyGames = listFamilyGames();
-  const isHidden = (appId: number) => {
-    if (!familyGames.has(appId)) return false;
-    return settings.isHidingPlayed || !hasPlayed(appId);
-  };
+  const isHidden = (appId: number) => familyGames.has(appId) && !hasPlayed(appId);
   const hidden = steamGames.filter(isHidden);
   if (hidden.length === 0) return { games: steamGames, hidden };
   const kept = steamGames.filter((appId) => !isHidden(appId));
-  const others = listPlayedGames().filter((appId) => !steamGames.includes(appId) && !isHidden(appId));
+  const others = listPlayedGames().filter((appId) => !steamGames.includes(appId));
   const games = [...kept, ...others.slice(0, hidden.length)];
   return { games, hidden };
 };
