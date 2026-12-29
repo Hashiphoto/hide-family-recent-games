@@ -1,0 +1,11 @@
+{
+  "name": "hide family recent games",
+  "author": "Hashiphoto",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["home", "library", "family"],
+    "description": "Hides Steam Family games from Recent Games on the home screen.",
+    "image": ""
+  }
+}
